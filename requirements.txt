@@ -1,0 +1,9 @@
+
+streamlit
+openai
+faiss-cpu
+sentence-transformers
+numpy
+pandas
+pydantic
+requests

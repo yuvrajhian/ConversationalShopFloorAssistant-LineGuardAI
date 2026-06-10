@@ -1,0 +1,5 @@
+
+Alarm E-204 indicates low hydraulic pressure.
+Check PS-17 sensor.
+Verify pressure above 110 bar.
+Reset alarm after correction.
